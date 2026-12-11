@@ -1,0 +1,7 @@
+data.json
+salt.key
+master_check.txt
+.venv/
+__pycache__/
+*.pyc
+.idea/
