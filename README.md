@@ -25,7 +25,7 @@ A desktop Password Manager built using Python and Tkinter. It helps users genera
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+  https://github.com/arshnachezhien/password-manager.git
    ```
 
 2. Navigate to the project folder:
